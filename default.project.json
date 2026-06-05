@@ -1,0 +1,6 @@
+{
+    "name": "Fabric",
+    "tree": {
+        "$path": "lib"
+    }
+}
