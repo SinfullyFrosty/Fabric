@@ -1,9 +1,0 @@
-[package]
-name = "frosty/fabric"
-version = "0.1.0"
-registry = "https://github.com/SinfullyFrosty/Package-index"
-realm = "shared"
-include = ["default.project.json", "lib/**", "wally.toml"]
-
-
-[dependencies]

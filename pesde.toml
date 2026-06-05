@@ -1,0 +1,4 @@
+[package]
+name = "sinfully_frosty/fabric"
+version = "0.1.0"
+description = "Service controller framework"
