@@ -6,4 +6,3 @@
 [tools]
 rojo = "rojo-rbx/rojo@7.5.1"
 lune = "lune-org/lune@0.9.4"
-moonwave = "evaera/moonwave@1.3.0"

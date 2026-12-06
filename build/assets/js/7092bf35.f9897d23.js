@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkdocs=self.webpackChunkdocs||[]).push([[935],{4410:e=>{e.exports=JSON.parse('{"sourceUrl":"https://github.com/SinfullyFrosty/Fabric/blob/master","baseUrl":"/Fabric/","classOrder":[{"section":"Framework","collapsed":true,"tag":"Framework"},{"section":"Utilities","collapsed":true,"tag":"Utilities"}],"apiCategories":[]}')}}]);

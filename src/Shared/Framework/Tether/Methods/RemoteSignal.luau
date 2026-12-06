@@ -132,7 +132,7 @@ function RemoteSignal:CreateSignal(parent: Instance, name: string)
             @method FireForEach
             @within RemoteSignal
             @server
-            @param players -- Fires fore each player in table
+            @param players {Player} -- The players to fire the signal for.
             @param ... any -- The arguments to deliver to players that pass the filter.
 
             Fires the signal only for players in list.
