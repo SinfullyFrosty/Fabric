@@ -7,3 +7,6 @@
 /*.rbxl.lock
 
 sourcemap.json
+
+# Moonwave build output
+/build
