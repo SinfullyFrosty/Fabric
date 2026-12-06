@@ -230,10 +230,11 @@ function Framework:Init(): Promise.Promise
             -- // Get all objects and create an init promise
             local promises: {Promise.Promise} = {}
             for frameworkName: string, frameworkObject: StoredObject<any> in FrameworkObjects do
-                if not frameworkObject.Object.OnInit then continue end -- // If no OnInit has been declared, then skip
+                local onInit: ((any) -> ())? = frameworkObject.Object.OnInit -- Used to fix type issues
+                if not onInit then continue end -- // If no OnInit has been declared, then skip
                 table.insert(promises, Promise.try(function()
                     local loadTime: number = os.clock()
-                    frameworkObject.Object:OnInit()
+                    onInit(frameworkObject.Object)
 
                     if ON_OBJECT_INIT then print(`[Framework]: Finished initializing '{frameworkName}' in {os.clock() - loadTime}s`) end
                 end))
