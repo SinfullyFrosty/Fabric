@@ -1,0 +1,34 @@
+{
+  "name": "Fabric",
+  "globIgnorePaths": ["**/.gitkeep"],
+  "tree": {
+    "$className": "DataModel",
+
+    "ReplicatedStorage": {
+      "Client": {
+        "$path": "src/Client",
+        "$properties": {
+          "RunContext": "Client"
+        }
+      },
+
+      "Framework": {
+        "$path": "src/Shared/Framework"
+      },
+
+      "Utilities": {
+        "$path": "src/Shared/Utilities"
+      },
+
+      "Types": {
+        "$path": "src/Shared/Types"
+      }
+    },
+
+    "ServerScriptService": {
+      "Server": {
+        "$path": "src/Server"
+      }
+    }
+  }
+}
